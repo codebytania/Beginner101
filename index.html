@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beginner 101 - Simple & Clean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="hreo.css" />
+  </head>
+
+  <body>
+    <header class="header pos-rel">
+      <button
+        type="button"
+        class="header-hamburger"
+        aria-label="Toggle to see full menu"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <a href="./"
+        ><img
+          src="https://www.beginner101.com/sources/images/site/0ab1ed6a6e9605f69031a2ee8a55c712.webp"
+          alt="logo"
+          class="main-site-logo"
+          style="max-width: 125px"
+      /></a>
+
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html" class="link-stand">Home</a></li>
+          <li><a href="Blogs.html" class="link-stand">Blogs</a></li>
+          <li><a href="categories.html" class="link-stand">Categories</a></li>
+          <li><a href="about.htm" class="link-stand">About</a></li>
+          <li><a href="contact.html" class="link-stand">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form method="GET" action="./" class="header-search-sec">
+        <input
+          type="text"
+          required
+          class="header-search"
+          name="q"
+          value=""
+          aria-label="Search Bar"
+        />
+        <button
+          type="submit"
+          class="fa-solid fa-magnifying-glass header-search-btn"
+          title="Click to Search"
+        ></button>
+      </form>
+
+      <div class="account-box">
+        <button
+          type="button"
+          class="btn-stand pos-rel account-profile"
+          aria-label="Click to access account"
+        >
+          <i class="fa-solid fa-user p1-centric"></i>
+        </button>
+      </div>
+    </header>
+    <section class="hero-section">
+      <button class="arrow-btn left-arrow">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <div class="container">
+        <div class="text-side">
+          <div class="author-row">
+            <img
+              src="pic/image2.png"
+              alt="Author Profile"
+              class="author-profile-img"
+            />
+            <div class="meta-info">
+              <span class="author-name">shayan khan</span>
+              <span class="post-info">Posted in <b>Beverages</b></span>
+              <span class="post-date">14 April 2026</span>
+            </div>
+          </div>
+          <h1 class="main-title">
+            Cold Brew vs Iced Coffee – What’s the Difference?
+          </h1>
+          <p class="blog-text">
+            When it comes to refreshing coffee drinks, cold brew and iced coffee
+            are two of the most popular choices. Many people think they are the
+            same, but in reality, they are very different in how they are made,
+            taste, and caffeine strength. In this guide, we'll break down the
+            key differences between cold
+          </p>
+        </div>
+        <div class="image-side">
+          <div class="image-wrapper">
+            <img src="pic/image.webp" class="featured-img" />
+
+            <div class="hero-overlay">
+              <button class="hero-btn">
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="arrow-btn right-arrow">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </section>
+    <section class="categories-section" id="categories">
+      <h1 class="section-title">Explore Categories in Beginner101</h1>
+      <div class="cardgrid">
+        <div class="card">
+          <img src="pic/pic 1.webp" alt="Beverages" />
+          <h2>Beverages</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pic/pic2.webp" alt="fruits" />
+          <h2>Fruits Vaggies</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pic/pic3.webp" alt="soupes" />
+          <h2>Soupes</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pic/pic4.webp" alt="healts depends" />
+          <h2>health depends</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+      </div>
+      <div class="cardgrid-1">
+        <div class="card">
+          <img src="pic/pic 5.webp" alt="Cream" />
+          <h2>cream</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pic/pic6.webp" alt="FLORE/WHEAT" />
+          <h2>FLORE/WHEAT</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pic/pic7.webp" alt="Sweets/Dessert" />
+          <h2>Sweets/Dessert</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pic/pic8.webp" alt="Sauces" />
+          <h2>Sauces</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+      </div>
+      <div class="cardgrid-2">
+        <div class="card">
+          <img src="pic/pic9.webp" alt="Salads" />
+          <h2>Salads</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pic/pic10.webp" alt="Cooked/fried/baked" />
+          <h2>Cooked/fried/baked</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-section1">
+      <h1 class="section-title">Read Our Latest Articles</h1>
+
+      <div class="articles">
+        <div class="card">
+          <img src="pic/image.webp" alt="" />
+          <h2>Cold Brew Vs Iced Coffee – What’s The Difference?</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="pic/pic 11.webp" alt="" />
+          <h2>How To Make Vegan Pasta Salad (Tasty)</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="pic/pic12.webp" alt="" />
+          <h2>How To Make Chickpea Salad Recipe</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="pic/pic13.webp" alt="" />
+          <h2>How To Make Wraps The Easy Way</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="pic/pic14.webp" alt="" />
+          <h2>How To Make Sandwich With Simple Steps</h2>
+          <div class="overlay">
+            <button>Explore</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- see what people like the most -->
+    <section class="popular-section">
+      <h1 class="section-title">See What People Like The Most</h1>
+      <div class="popular-box">
+        <div class="popular-left">
+          <div class="popular-img-box">
+            <img src="pic/pic15.webp" alt="flour snacks" />
+            <div class="overlay">
+              <button>Explore</button>
+            </div>
+          </div>
+          <h2>How to Make Snacks with Flour (Easy Recipes You'll Love)</h2>
+          <p class="popular-text">
+            Ever feel hungry in the evening and crave something crispy, warm,
+            and quick? Well… the good news is, you don't need fancy ingredients.
+          </p>
+          <div class="author-row">
+            <img
+              src="pic/author2.jpg"
+              alt="Author"
+              class="author-profile-img"
+            />
+            <div class="meta-info">
+              <span class="author-name">Alburtu dyn</span>
+              <span class="post-info">Posted in <b>Flour/wheat</b></span>
+              <span class="post-date">19 October 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="popular-right">
+          <div class="ad-card">
+            <img src="pic/pic sir.webp" class="ad-img" alt="advertisement" />
+            <h2 class="ad-title">Got an Idea to develop?</h2>
+            <div class="ad-company">
+              <img src="pic/pic sir.webp" alt="company" />
+              <h3>Ahsan Khan</h3>
+            </div>
+            <p class="ad-desc">Web Development and Systems Design</p>
+            <a href="#" class="ad-btn link-stand">Visit</a>
+          </div>
+
+          <div class="ad-card">
+            <img src="pic/pic 111.webp" class="ad-img" alt="advertisement" />
+            <h2 class="ad-title">Publish Your Ad Here!</h2>
+            <div class="ad-company">
+              <img src="pic/favicon-logo.webp" alt="company" />
+              <h3>Beginner101</h3>
+            </div>
+            <p class="ad-desc">
+              Want to reach an audience that loves your kitchen craft? Say no
+              more, click below!
+            </p>
+            <a href="#" class="ad-btn link-stand">Visit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- more in popularity -->
+    <section class="categories-section1 sectionlast">
+      <h1 class="section-title">More in Popularity</h1>
+      <div class="pop-posts">
+        <div class="pop-post">
+          <div class="pop-post-img">
+            <img src="pic/pic15.webp" alt="flour snacks" />
+            <div class="overlay">
+              <button><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="author-row">
+            <img
+              src="pic/author2.jpg"
+              alt="Author"
+              class="author-profile-img"
+            />
+            <div class="meta-info">
+              <span class="author-name">Alburtu dyn</span>
+              <span class="post-info">Posted in <b>Flour/wheat</b></span>
+              <span class="post-date">19 October 2025</span>
+            </div>
+          </div>
+          <h3>How to Make Snacks with Flour (Easy Recipes You'll Love)</h3>
+          <p>
+            Ever feel hungry in the evening and crave something crispy, warm,
+            and quick? Well… the good news is
+          </p>
+        </div>
+
+        <div class="pop-post">
+          <div class="pop-post-img">
+            <img src="pic/pic16.webp" alt="macaroni fruit salad" />
+            <div class="overlay">
+              <button><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="author-row">
+            <img
+              src="pic/author2.jpg"
+              alt="Author"
+              class="author-profile-img"
+            />
+            <div class="meta-info">
+              <span class="author-name">Alburtu dyn</span>
+              <span class="post-info">Posted in <b>Salads</b></span>
+              <span class="post-date">19 October 2025</span>
+            </div>
+          </div>
+          <h3>Make Macaroni Fruit Salad the Easy Way!</h3>
+          <p>
+            Make fruit salad sweetened, with tasty fruits or just two, with
+            macaroni, pasta, with fruit cocktail
+          </p>
+        </div>
+
+        <div class="pop-post">
+          <div class="pop-post-img">
+            <img src="pic/pic17.webp" alt="fruit snacks" />
+            <div class="overlay">
+              <button><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="author-row">
+            <img
+              src="pic/author2.jpg"
+              alt="Author"
+              class="author-profile-img"
+            />
+            <div class="meta-info">
+              <span class="author-name">Alburtu dyn</span>
+              <span class="post-info">Posted in <b>Fruit/Veggies</b></span>
+              <span class="post-date">19 October 2025</span>
+            </div>
+          </div>
+          <h3>How to Make Fruit Snacks</h3>
+          <p>
+            Snacks made of food, whether a jello, with or without gelatin,
+            softer, healthy—you'll find each one
+          </p>
+        </div>
+
+        <div class="pop-post">
+          <div class="pop-post-img">
+            <img src="pic/pic18.webp" alt="soup without chicken" />
+            <div class="overlay">
+              <button><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="author-row">
+            <img
+              src="pic/author2.jpg"
+              alt="Author"
+              class="author-profile-img"
+            />
+            <div class="meta-info">
+              <span class="author-name">Alburtu dyn</span>
+              <span class="post-info">Posted in <b>Soups</b></span>
+              <span class="post-date">19 October 2025</span>
+            </div>
+          </div>
+          <h3>How to Make Soup Without Chicken</h3>
+          <p>
+            You don't need chicken to make a tasty soup! You can easily prepare
+            delicious soups without chicken
+          </p>
+        </div>
+
+        <div class="pop-post">
+          <div class="pop-post-img">
+            <img src="pic/pic19.webp" alt="cucumber salad" />
+            <div class="overlay">
+              <button><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="author-row">
+            <img
+              src="pic/author2.jpg"
+              alt="Author"
+              class="author-profile-img"
+            />
+            <div class="meta-info">
+              <span class="author-name">Alburtu dyn</span>
+              <span class="post-info">Posted in <b>Salads</b></span>
+              <span class="post-date">19 October 2025</span>
+            </div>
+          </div>
+          <h3>Make Perfect Cucumber Salad</h3>
+          <p>
+            A perfect salad for health. Simple but the best dressing, with a few
+            additional options you may prefer
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+      <ul class="footer-links">
+        <li><a href="disclaimer.html" class="link-stand">Disclaimer</a></li>
+        <li><a href="terms.html" class="link-stand">Terms & Conditions</a></li>
+        <li><a href="privacy.html " class="link-stand">Privacy Policy</a></li>
+      </ul>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+        <a href="#"><i class="fa-brands fa-reddit-alien"></i></a>
+        <a href="#"><i class="fa-brands fa-quora"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#"><i class="fa-brands fa-medium"></i></a>
+      </div>
+
+      <p class="footer-text">Beginner101 © 2026. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
